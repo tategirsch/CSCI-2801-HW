@@ -1,0 +1,6 @@
+This is a test to see if it works
+beeee boooopdasfafswnevowru(it works?)
+-Tate Girsch
+:wq - save and quit
+:w -save
+:q! quit and dont save
